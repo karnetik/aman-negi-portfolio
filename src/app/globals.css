@@ -5,32 +5,69 @@ button, input, textarea { font: inherit; color: inherit; }
 button { background: none; border: 0; padding: 0; cursor: pointer; }
 a { color: inherit; text-decoration: none; }
 
+
 body {
   margin: 0;
-  background: #171a2b;
+  background: #1e1e2e;
   font-family: var(--font-mono, ui-monospace), ui-monospace, "Cascadia Code", Menlo, Consolas, monospace;
   font-size: 14px;
   line-height: 1.65;
 }
 
-/* Themes */
+/* Catppuccin Mocha */
 .desktop {
-  --sky-top: #161a33; --sky-low: #7a5a86; --sun: #f2b880;
-  --r1: #56497a; --r2: #3b3763; --r3: #27284a; --r4: #191b33;
-  --panel: rgba(22, 24, 44, 0.9); --raise: #2a2e4e; --line: #454a73;
-  --text: #e3e6f7; --muted: #a6adcf; --a1: #7fd8ee; --a2: #cba6f7;
+  --sky-top: #1e1e2e;
+  --sky-low: #45475a;
+  --sun: #f9e2af;
+
+  --r1: #585b70;
+  --r2: #45475a;
+  --r3: #313244;
+  --r4: #181825;
+
+  --panel: rgba(30, 30, 46, 0.94);
+  --raise: #313244;
+  --line: #45475a;
+
+  --text: #cdd6f4;
+  --muted: #a6adc8;
+  --a1: #89b4fa;
+  --a2: #cba6f7;
 }
+
+/* Optional alternative palettes */
 .desktop[data-theme="pine"] {
-  --sky-top: #0c1f22; --sky-low: #4f7a6b; --sun: #e9dca0;
-  --r1: #356056; --r2: #23463f; --r3: #16302d; --r4: #0d1f1e;
-  --panel: rgba(14, 29, 28, 0.91); --raise: #1f3c38; --line: #3d625a;
-  --text: #e2efe8; --muted: #a0bdb2; --a1: #a6e3a1; --a2: #e9d585;
+  --sky-top: #0c1f22;
+  --sky-low: #4f7a6b;
+  --sun: #e9dca0;
+  --r1: #356056;
+  --r2: #23463f;
+  --r3: #16302d;
+  --r4: #0d1f1e;
+  --panel: rgba(14, 29, 28, 0.91);
+  --raise: #1f3c38;
+  --line: #3d625a;
+  --text: #e2efe8;
+  --muted: #a0bdb2;
+  --a1: #a6e3a1;
+  --a2: #e9d585;
 }
+
 .desktop[data-theme="ember"] {
-  --sky-top: #201418; --sky-low: #a3553f; --sun: #ffd08a;
-  --r1: #773d3a; --r2: #532d31; --r3: #362026; --r4: #21151a;
-  --panel: rgba(34, 22, 26, 0.91); --raise: #462c31; --line: #6d474a;
-  --text: #f6e6df; --muted: #cdaca4; --a1: #ffb37a; --a2: #f58c9b;
+  --sky-top: #201418;
+  --sky-low: #a3553f;
+  --sun: #ffd08a;
+  --r1: #773d3a;
+  --r2: #532d31;
+  --r3: #362026;
+  --r4: #21151a;
+  --panel: rgba(34, 22, 26, 0.91);
+  --raise: #462c31;
+  --line: #6d474a;
+  --text: #f6e6df;
+  --muted: #cdaca4;
+  --a1: #ffb37a;
+  --a2: #f58c9b;
 }
 
 .desktop {
